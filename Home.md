@@ -1,1 +1,1 @@
-jupyter nbconvert --to html tp1_exploration.ipynb
+<a href=/tp1_exploration.ipynb>Notebook</a>
