@@ -1,1 +1,1 @@
-<a href=/tp1_exploration.ipynb>Notebook</a>
+<a href=/NicoMalta/ML-UCSE/tp1_exploration.ipynb>Notebook</a>
